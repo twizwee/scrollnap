@@ -1,6 +1,6 @@
 **Русский** | [English](README.en.md)
 
-# Scrollnap (прототип)
+# Scrollnap
 
 Instagram без Reels, Explore, рекомендаций и рекламы: нативная оболочка iOS вокруг мобильного сайта в `WKWebView`. Личный прототип, не для App Store.
 
