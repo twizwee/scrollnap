@@ -1,0 +1,6 @@
+// Подпись. Выбери свою команду в Xcode: таргет NoReels → Signing & Capabilities → Team.
+// Bundle ID получит на конце твой Team ID, поэтому ни с кем не совпадёт.
+PRODUCT_BUNDLE_IDENTIFIER = com.scrollnap.app$(DEVELOPMENT_TEAM)
+
+// Необязательный личный файл, в git не попадает. Значения из него важнее строки выше.
+#include? "Signing.local.xcconfig"
