@@ -1,6 +1,6 @@
 [Русский](README.md) | **English**
 
-# Scrollnap (prototype)
+# Scrollnap
 
 Instagram without Reels, Explore, suggested posts or ads: a native iOS shell around the mobile website in a `WKWebView`. A personal prototype, not meant for the App Store.
 
